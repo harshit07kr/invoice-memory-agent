@@ -1,0 +1,28 @@
+{
+  "vendors": {
+    "Supplier GmbH": {
+      "vendorName": "Supplier GmbH",
+      "fieldAnchors": {
+        "serviceDate": [
+          "Leistungsdatum"
+        ]
+      },
+      "skuMappings": {},
+      "taxInclusive": false
+    },
+    "Parts AG": {
+      "vendorName": "Parts AG",
+      "fieldAnchors": {},
+      "skuMappings": {},
+      "taxInclusive": true
+    },
+    "Freight & Co": {
+      "vendorName": "Freight & Co",
+      "fieldAnchors": {},
+      "skuMappings": {
+        "Seefracht / Shipping": "FREIGHT"
+      },
+      "taxInclusive": false
+    }
+  }
+}
